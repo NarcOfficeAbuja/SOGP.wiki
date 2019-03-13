@@ -1,6 +1,6 @@
 In carrying out a mail merge, it became necessary to create a data source for personal details of addressees. Also, some quick and dirty scripting was also necessary to generate the appropriate salutations for respective individuals being reached.
 
-The PowerShell script ***contact-details-object.ps1*** contains the definition of a function that can be dot-sourced for this purpose. The function, `New-ContactDetailsObject` receives as input the *Title*, *Name*, *Address* and *Location* of an individual. An optional parameter `isFemale` is also provided.
+The PowerShell script ***[contact-details-object.ps1](https://github.com/NarcOfficeAbuja/SOGP/blob/master/BOT/contact-details-object.ps1)*** contains the definition of a function that can be dot-sourced for this purpose. The function, `New-ContactDetailsObject` receives as input the *Title*, *Name*, *Address* and *Location* of an individual. An optional parameter `isFemale` is also provided.
 
 The function returns a `PSCustomObject` with the following keys - `name`, `address`, `location` and `salutation`. These are the fields to be applied in the mail merge.
 
